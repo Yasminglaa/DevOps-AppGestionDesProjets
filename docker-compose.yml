@@ -19,7 +19,7 @@ services:
       retries: 10
 
   backend:
-    build: ./backend
+    image: yasminglaa/devops-app:1.0.0
     container_name: spring-backend
     restart: unless-stopped
     depends_on:
@@ -35,7 +35,7 @@ services:
       - devops-net
 
   frontend:
-    build: ./frontend
+    image: yasminglaa/devops-front:1.0.0
     container_name: angular-frontend
     restart: unless-stopped
     depends_on:
